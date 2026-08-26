@@ -1,0 +1,147 @@
+* {
+box-sizing: border-box;
+}
+
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background:;
+color: black ;
+}
+
+
+header {
+background: darkcyan;    ;
+color: white;
+padding: 20px 8%;
+display: flex;
+align-items: center;
+}
+
+header h1 {
+margin: 0;
+}
+
+nav {
+display: flex;
+gap: 20px;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+padding: 8px;
+}
+
+nav a:hover {
+background: white;
+color: blue;
+border-radius: 5px;
+}
+
+main {
+width: 90%;
+max-width: 1100px;
+margin: 30px auto;
+}
+
+section {
+margin-bottom: 40px;
+}
+
+.intropage, .contact {
+background: whitesmoke;
+padding: 25px;
+text-align: center;
+border-radius: 10px;
+}
+
+h2 {
+text-align: center;
+}
+
+.clubs {
+display: flex;
+gap: 25px;
+}
+
+.card {
+background: whitesmoke;
+width: 60%;
+padding: 15px;
+margin: 5px;
+border: 1px solid #ddd;
+border-radius: 10px;
+text-align: center;
+transition: 0.5s;
+}
+
+.card img {
+width: 100%;
+height: 170px;
+object-fit: cover;
+border-radius: 7px;
+}
+
+.card:hover {
+box-shadow: 0 5px 15px gray;
+}
+
+button {
+background: blueviolet;
+color: white;
+border: none;
+padding: 10px 18px;
+border-radius: 5px;
+}
+
+.gallery {
+display: flex;
+gap: 20px;
+flex-wrap: wrap;
+}
+
+.gallery img {
+width: 23%;
+height: 180px;
+object-fit: cover;
+padding: 5px;
+border: 2px solid white;
+border-radius: 8px;
+transition: 0.3s;
+}
+
+.gallery img:hover {
+    box-shadow: 0 5px 15px gray;
+}
+
+footer {
+background: blueviolet;
+color: white;
+text-align: center;
+padding: 18px;
+}
+
+footer p {
+margin: 5px;
+}
+
+@media (max-width: 700px) {
+header {
+flex-direction: column;
+gap: 15px;
+}
+
+.clubs {
+flex-direction: column;
+}
+
+.card {
+width: 100%;
+}
+
+.gallery img {
+width: 50%;
+}
+}
